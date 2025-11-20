@@ -1,0 +1,12 @@
+
+**************************************************************************************************
+
+1.- Crear una factura: Que se puede guardar o imprimir.
+2.- Crear una funcion donde consulte los ingresos mensuales del gimnasio
+2.1- Ingreso cuotas mensuales
+2.2- Ingreso de nuevas inscripciones
+2.3.- Ingresos servicios
+2.4.- Ingresos de alimentos y bebidas
+Gastos varios
+Gastos fijo 5000.00
+3.- Crear una plantilla de gastos semanales arroje el promedio de gastos
